@@ -1,0 +1,16 @@
+{
+	"FileVersion": 3,
+	"Version": 7,
+	"VersionName": "2AF9DE5C4175FB0D44C15E9CCC32814F",
+	"FriendlyName": "HNKStundenplanManager",
+	"Description": "HNK StundenplanRP&cf_ugcID=1282828",
+	"Category": "UGC",
+	"CreatedBy": "Hank",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "https://legacy.curseforge.com/hogwarts-legacy/mods/hnkstundenplanmanager",
+	"SupportURL": "",
+	"SDKVersion": 1372712,
+	"CookedCKitVersion": 1372712,
+	"CanContainContent": true
+}

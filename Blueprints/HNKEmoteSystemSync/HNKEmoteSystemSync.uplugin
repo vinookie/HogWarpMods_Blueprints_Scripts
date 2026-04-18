@@ -1,0 +1,16 @@
+{
+	"FileVersion": 3,
+	"Version": 9,
+	"VersionName": "DE253B7C41974E7F9DDDF18D53F40A52",
+	"FriendlyName": "HNKEmoteSystemSync",
+	"Description": "Emote&cf_ugcID=1285562",
+	"Category": "UGC",
+	"CreatedBy": "Hank",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "https://legacy.curseforge.com/hogwarts-legacy/mods/hnkemotesystemsync",
+	"SupportURL": "",
+	"SDKVersion": 1404437,
+	"CookedCKitVersion": 1404437,
+	"CanContainContent": true
+}

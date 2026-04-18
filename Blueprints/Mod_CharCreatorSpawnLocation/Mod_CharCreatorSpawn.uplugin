@@ -1,0 +1,16 @@
+{
+	"FileVersion": 3,
+	"Version": 39,
+	"VersionName": "9B70D0F940167B296C2C0F97807FFCE2",
+	"FriendlyName": "Mod_CharCreatorSpawn",
+	"Description": "SpawnForCreation&cf_ugcID=1283402",
+	"Category": "UGC",
+	"CreatedBy": "Vinookie",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "https://legacy.curseforge.com/hogwarts-legacy/mods/mod-charcreatorspawn",
+	"SupportURL": "",
+	"SDKVersion": 1372712,
+	"CookedCKitVersion": 1404437,
+	"CanContainContent": true
+}

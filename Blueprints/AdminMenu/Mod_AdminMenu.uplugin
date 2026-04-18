@@ -1,0 +1,16 @@
+{
+	"FileVersion": 3,
+	"Version": 25,
+	"VersionName": "FDD882884453564ED7379E94E541FE99",
+	"FriendlyName": "Mod_AdminMenu",
+	"Description": "adminMenu&cf_ugcID=1283858",
+	"Category": "UGC",
+	"CreatedBy": "Vinookie",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "https://legacy.curseforge.com/hogwarts-legacy/mods/mod-adminmenu",
+	"SupportURL": "",
+	"SDKVersion": 1372712,
+	"CookedCKitVersion": 1404437,
+	"CanContainContent": true
+}
